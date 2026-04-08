@@ -1,30 +1,43 @@
 {
   "expo": {
-    "name": "payu",
+    "name": "PayU",
     "slug": "payu",
     "version": "1.0.0",
+    "scheme": "payu",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#0D0D0D"
     },
-    "ios": {
-      "supportsTablet": true
-    },
+    "plugins": [
+      "expo-router",
+      "expo-font"
+    ],
     "android": {
+      "package": "com.yourname.payu",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#0D0D0D"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false
     },
+    "ios": {
+      "bundleIdentifier": "com.yourname.payu",
+      "supportsTablet": false
+    },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "bf708bac-a277-44b1-92c5-e2c8cadfc924"
+      }
     }
   }
 }
